@@ -1,0 +1,7 @@
+AI Usage Statement:
+
+I use AI tools for the following purposes:
+1. Writing and refining text content in the README file
+2. Checking and clarifying the meaning of Git commands
+
+All original code and project logic are written by me without AI assistance.
