@@ -1,0 +1,125 @@
+/* ======================================================================
+   brand.css — WebDevTnT Brand Layer
+   Shared design tokens, typography, footer styling
+   ====================================================================== */
+
+/* -------------------
+   1. Root Tokens
+------------------- */
+:root {
+  --brand-primary: #153c6d;
+  --brand-accent: #feca52;
+  --ink: #0f172a;
+  --ink-subtle: #475569;
+  --surface: #ffffff;
+  --radius: 5px;
+  --shadow-soft: 8px 9px 19px 4px #000000cf;
+  --focus-outline: rgba(99, 102, 241, 0.9);
+  --valid: #22c55e;
+  --invalid: #dc2626;
+}
+
+/* -------------------
+   2. Global Base
+------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: "Roboto", system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: linear-gradient(#fdbc97, #fd9475, #f2331a);
+  overflow-x: hidden;
+}
+
+/* -------------------
+   3. Typography
+------------------- */
+h1,
+h2,
+h3 {
+  color: var(--surface);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 1rem 0;
+}
+h2 {
+  font-size: clamp(1.2rem, 3vw, 1.6rem);
+  margin: 0.75rem 0;
+}
+
+/* -------------------
+   4. Footer Branding
+------------------- */
+footer {
+  margin-bottom: 20px;
+  inset-inline: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+  background-color: #d72812;
+  backdrop-filter: blur(6px) saturate(140%);
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  z-index: 3;
+}
+footer .brand {
+  font-weight: 600;
+  color: var(--ink);
+}
+footer .tag {
+  font-style: italic;
+  color: var(--ink-subtle);
+}
+
+/* -------------------
+   5. Utility Tokens
+------------------- */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* -------------------
+   6. Glass Container Utility
+------------------- */
+/* A flexible glass panel for cards, forms, callouts, etc. */
+.glass {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 1em;
+  box-shadow: 5px 25px 50px rgba(0, 0, 0, 0.15), inset -8px -15px 10px rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px) saturate(140%);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  transition: background 0.3s ease;
+}
+
+/* Optional hover / focus polish */
+.glass:hover,
+.glass:focus-within {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}

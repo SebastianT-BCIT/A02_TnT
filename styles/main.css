@@ -1,0 +1,189 @@
+/* -------------------
+   Main form
+------------------- */
+
+.form-wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5625rem 3.125rem 3.125rem 3.125rem;
+}
+
+.form-wrap form {
+  background-color: #fff;
+}
+form {
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+}
+form h1 {
+  color: var(--brand-primary);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  text-decoration: underline;
+  text-underline-offset: 15px;
+}
+
+form h3 {
+  color: var(--ink);
+}
+
+/* Set the fieldse with the lengend */
+
+form fieldset {
+  border-bottom: unset;
+  border-left: unset;
+  border-right: unset;
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  padding-inline: unset;
+}
+form fieldset legend {
+  font-weight: bold;
+  padding-inline: 0.625rem;
+  margin-left: 1rem;
+  font-size: 1.5rem;
+  margin-bottom: 0.625rem;
+}
+
+/* set the number in the legend */
+.legend-number {
+  background-color: var(--brand-primary);
+  color: var(--surface);
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+}
+/* inputs styles */
+form input,
+select,
+textarea {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background-color: #e8eeef;
+  border-radius: 5px;
+}
+
+form input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--brand-accent);
+  background-color: #fff;
+}
+/* help text */
+.help-text {
+  font-style: italic;
+  font-size: 0.875rem;
+  margin-top: 5px;
+  line-height: 0.875rem;
+}
+/* checkboxes */
+.checkboxes-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  position: relative;
+}
+
+.checkboxes-wrap label {
+  width: calc(33% - 0.5rem);
+  margin-right: 0.5rem;
+}
+
+.checkboxes-wrap input[type="checkbox"] {
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border: 1px solid gray;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.checkboxes-wrap input[type="checkbox"]:checked {
+  background-color: #0078d7;
+  border-color: #0078d7;
+}
+.checkboxes-wrap input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: white;
+  font-size: 10px;
+  position: absolute;
+  transform: translateX(-4px) translateY(-7px);
+}
+
+.checkboxes-wrap input[type="checkbox"]:focus {
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+.checkboxes-wrap label {
+  cursor: pointer;
+}
+/* Radio button styles */
+.radio-wrap {
+  display: flex;
+  justify-content: space-between;
+}
+
+.radio-wrap label {
+  cursor: pointer;
+}
+/* Magic select option */
+.magic-details {
+  max-height: 0;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transition: all 0.6s ease;
+}
+
+.magic-details.show {
+  max-height: 200px;
+  opacity: 1;
+  margin-top: 0.5rem;
+}
+
+/* form buttons */
+.form-btns {
+  display: flex;
+  flex-direction: column;
+  row-gap: 32px;
+}
+.submit-btn {
+  background-color: var(--brand-primary);
+  color: var(--surface);
+  padding: 0.75rem;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.submit-btn:focus {
+  color: var(--ink);
+  outline: 2px solid var(--brand-primary);
+}
+
+.reset-btn {
+  color: var(--invalid);
+  padding: 0.75rem;
+  border: 1px solid gray;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.reset-btn:focus {
+  color: #fff;
+  border: none;
+  background-color: var(--invalid);
+}
+/* help class */
+.mt-4 {
+  margin-top: 8px;
+}

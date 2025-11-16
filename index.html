@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS files -->
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/brand.css" />
+    <link rel="stylesheet" href="/styles/main.css" />
+
+    <!-- JavaScript files -->
+    <script src="./scripts/script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="form-wrap">
+        <form action="#" method="post" id="my-form">
+          <h1>Signup</h1>
+          <fieldset>
+            <legend><span class="legend-number">1</span> Account Info</legend>
+            <label for="fullName" class="visually-hidden"></label>
+            <input type="text" name="fullName" id="fullName" placeholder="Full Name..." required />
+            <label for="email" class="visually-hidden"></label>
+            <input type="email" name="email" id="email" placeholder="Email..." required />
+            <label for="password" class="visually-hidden"></label>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Password..."
+              pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{12,}$"
+              title="Require at least one each of uppercase, lowercase, number, and symbol. Be a minimum 12 characters long"
+              aria-label="Require at least one each of uppercase, lowercase, number, and symbol. Be a minimum 12 characters long"
+              required
+            />
+            <span class="help-text">Minimun 12 characters.<br />Must include uppercase, lowercase, number and symbol.</span>
+          </fieldset>
+          <fieldset>
+            <legend><span class="legend-number">2</span> Dev Skills</legend>
+            <h3>Core Languages</h3>
+            <div class="checkboxes-wrap">
+              <label> <input type="checkbox" name="core-languages" value="html" /> HTML </label>
+              <label> <input type="checkbox" name="core-languages" value="css" /> CSS </label>
+              <label> <input type="checkbox" name="core-languages" value="javascript" /> JavaScript </label>
+              <label> <input type="checkbox" name="core-languages" value="php" /> PHP </label>
+              <label> <input type="checkbox" name="core-languages" value="c#" /> C# </label>
+              <label> <input type="checkbox" name="core-languages" value="kotlin" /> Kotlin </label>
+            </div>
+            <h3>Libraries / Frameworks</h3>
+            <div class="checkboxes-wrap">
+              <label> <input type="checkbox" name="libraries-frameworks" value="react" /> React </label>
+              <label> <input type="checkbox" name="libraries-frameworks" value="angular" /> Angular </label>
+              <label> <input type="checkbox" name="libraries-frameworks" value="vuejs" /> Vue.js </label>
+            </div>
+            <h3>Dev Ops</h3>
+            <div class="checkboxes-wrap">
+              <label> <input type="checkbox" name="dev-ops" value="git" /> GIT </label>
+              <label> <input type="checkbox" name="dev-ops" value="gulp" /> Gulp </label>
+              <label> <input type="checkbox" name="dev-ops" value="docker" /> Docker </label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="legend-number">3</span> Experience</legend>
+            <div class="radio-wrap">
+              <label><input type="radio" name="experience" value="beginner" />Beginner</label>
+              <label><input type="radio" name="experience" value="intermediate" />Intermediate</label>
+              <label><input type="radio" name="experience" value="Advanced" />Advanced</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="legend-number">4</span> Other</legend>
+            <label for="how-hear">How did you hear about us?</label>
+            <select name="how-hear" id="how-hear">
+              <option value="">Please Select..</option>
+              <optgroup label="Person">
+                <option value="friend">Friend</option>
+                <option value="family">Family</option>
+                <option value="colleague">Colleague</option>
+              </optgroup>
+              <optgroup label="Media">
+                <option value="internet">Internet</option>
+                <option value="radio">Radio</option>
+                <option value="tv">TV</option>
+                <option value="newspaper">Newspaper</option>
+              </optgroup>
+              <optgroup label="Other">
+                <option value="magic">Magic!</option>
+                <option value="other">Other</option>
+              </optgroup>
+            </select>
+            <div class="magic-details">
+              <label for="magic">Details, please...</label>
+              <input type="text" name="magisDetails" id="magic" placeholder="Do tell!" />
+            </div>
+            <label for="comments" class="mt-4">Comments</label>
+            <textarea name="comments" id="comments" rows="5"></textarea>
+          </fieldset>
+          <div class="form-btns">
+            <input type="submit" class="submit-btn" value="Submit" />
+            <button type="reset" class="reset-btn" id="reset-btn">Clear Form</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; <span class="year"></span> Sebastian Taraguay</p>
+    </footer>
+  </body>
+</html>
