@@ -35,7 +35,7 @@ body {
   font-family: "Roboto", system-ui, sans-serif;
   line-height: 1.6;
   color: var(--ink);
-  background: linear-gradient(#fdbc97, #fd9475, #f2331a);
+  background-image: radial-gradient(circle, rgba(2, 175, 184, 1) 0%, rgba(2, 32, 45, 1) 100%);
   overflow-x: hidden;
 }
 
@@ -69,14 +69,15 @@ footer {
   align-items: center;
   padding: 0.6rem 1rem;
   font-size: 0.85rem;
-  background-color: #d72812;
+  background-color: var(--brand-primary);
+  color: var(--surface);
   backdrop-filter: blur(6px) saturate(140%);
   border-top: 1px solid rgba(0, 0, 0, 0.06);
   z-index: 3;
 }
 footer .brand {
   font-weight: 600;
-  color: var(--ink);
+  color: var(--surface);
 }
 footer .tag {
   font-style: italic;
